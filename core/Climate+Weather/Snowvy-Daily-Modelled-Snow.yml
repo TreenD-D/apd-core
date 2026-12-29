@@ -1,0 +1,26 @@
+---
+title: Snowvy Daily Modelled Snow by Region
+homepage: https://snowvy.com/snow-list/
+category: Climate+Weather
+description: Daily CC BY 4.0 CSV and JSON rankings of modelled snow depth and 7-day new snow near the highest lift across 67 ski regions in the European Alps, Pyrenees, United States, and Canada. Modelled context only — not measured station data or an avalanche forecast.
+keywords: snow, snowpack, snow depth, snowfall, skiing, mountains, open data
+temporal: daily rolling
+spatial: 67 ski regions (Alps, Pyrenees, US, Canada)
+access_level: public
+copyrights: CC BY 4.0 (Snowvy; upstream credits below)
+accrual_periodicity: daily
+language: en
+license: CC BY 4.0
+publisher: Snowvy
+organization: Snowvy
+sources:
+  - name: Snowvy Daily Snow List (CSV)
+    access_url: https://snowvy.com/snow-list/snow-by-region.csv
+  - name: Snowvy Daily Snow List (JSON)
+    access_url: https://snowvy.com/snow-list/snow-by-region.json
+  - name: Open-Meteo (ECMWF IFS open data, CC BY 4.0)
+    access_url: https://open-meteo.com/
+  - name: Copernicus GLO-30 DEM
+    access_url: https://dataspace.copernicus.eu/
+  - name: OpenStreetMap / OpenSkiMap (ODbL 1.0)
+    access_url: https://openskimap.org/
